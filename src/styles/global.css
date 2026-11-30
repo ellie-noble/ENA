@@ -613,6 +613,18 @@ hr {
   background: #ffffff;
 }
 
+.tag {
+  font-family:'OCR-B 10 Pitch BT';
+  display: inline;
+  padding-left: 1em;
+}
+
+.tag a {
+  color:#d52bd3;
+  text-decoration: none;
+}
+
+
 /* Footer Styling */
 
 .footer {

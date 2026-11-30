@@ -1,0 +1,30 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import BlogPost from '../../../components/BlogPost.astro';
+
+export async function getStaticPaths() {
+  const allBlog = await getCollection("blog");
+  const uniqueTags = [...new Set(allBlog.map((blog) => blog.data.tags).flat())];
+
+  return uniqueTags.map((tag) => {
+    const filteredBlog = allBlog.filter((blog) => 
+      blog.data.tags.includes(tag)
+    );
+    return {
+      params: { tag },
+      props: { blog: filteredBlog },
+    };
+  });
+}
+
+const { tag } = Astro.params;
+const { blog } = Astro.props;
+
+---
+<BaseLayout pageTitle={tag}>
+  <p>Work tagged with {tag}</p>
+  <ul>
+    {blog.map((blog) => <BlogPost url={`/posts/${blog.id}/`} title={blog.data.title} />)}
+  </ul>
+</BaseLayout>
