@@ -619,6 +619,18 @@ hr {
   padding-left: 1em;
 }
 
+.tags p {
+  color: #d52bd3;
+}
+
+.tags-list p:not(:last-child)::after {
+    content: ",";
+  }
+
+  .tags-list p:last-child::after {
+    content: ".";
+  }
+
 .tag a {
   color:#d52bd3;
   text-decoration: none;

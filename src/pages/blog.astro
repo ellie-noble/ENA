@@ -28,10 +28,12 @@ const renderedPosts = await Promise.all(
 				<hr />
 				<p style="color:#7a6796; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em;">by {post.data.author}</p>
 				  <div class="tags" >
-					<p style="display:inline; color:#d52bd3; font-family:'OCR-B 10 Pitch BT'">Tagged:</p>
+					<p style="display:inline; font-family:'OCR-B 10 Pitch BT'">Tagged:</p>
+					<div class="tags-list" style="display:inline">
     				{post.data.tags.map((tag: string) => (
-      					<p class="tag"><a href={`/tags/${tag}`}>'{tag}'</a></p>
+      					<p class="tag"><a href={`/tags/${tag}`}>{tag}</a></p>
    					))}
+					</div>
   				</div>
 				<p style="color:#d6cedc; font-style: italic;">Image Credits: {post.data.coverCredits}</p>
 				<br />
