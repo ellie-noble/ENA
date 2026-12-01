@@ -12,6 +12,13 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.5"
+    "@astrojs/rss": "^4.0.19",
+    "astro": "^7.4.13"
+  },
+  "optionalDependencies": {
+    "fsevents": "^2.3.3"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }

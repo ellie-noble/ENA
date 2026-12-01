@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import BlogPost from '../../../components/BlogPost.astro';
+import { Image } from "astro:assets";
 
 export async function getStaticPaths() {
   const allBlog = await getCollection("blog");
@@ -23,8 +24,17 @@ const { blog } = Astro.props;
 
 ---
 <BaseLayout pageTitle={tag}>
-  <p>Work tagged with {tag}</p>
+  <div class="blog-container">
+  <div class="content">
+    <div class="blog-posts">
+  <p>Posts tagged with {tag}:</p>
   <ul>
-    {blog.map((blog) => <BlogPost url={`/posts/${blog.id}/`} title={blog.data.title} />)}
+    {blog.map((blog) => 
+    <a href={`/posts/${blog.id}/`}><Image src={blog.data.cover} alt={blog.data.coverAlt} width="1260" /></a>
+    <BlogPost url={`/posts/${blog.id}/`} title={blog.data.title} pubDate={blog.data.pubDate} series={blog.data.series} />)}
+    
   </ul>
+  </div>
+  </div>
+</div>
 </BaseLayout>

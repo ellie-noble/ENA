@@ -18,14 +18,26 @@ const { frontmatter } = Astro.props;
         quality={100}
       />
     )}
-<h1>{frontmatter.title}</h1>
-
-
-
-<p><em>{frontmatter.description}</em></p>
-<p>by: {frontmatter.author}</p>
-<p>Published on: {frontmatter.pubDate.toLocaleDateString()}</p>
+<h1 style="margin-top:0.5em; margin-bottom: 0.5em">{frontmatter.title}</h1>
+<hr />
+<h5 style="text-transform: uppercase; color:#d52bd3">{frontmatter.series}</h5>
+<p class="post-date" style="margin-block-start: 0; margin-block-end: 0.5em; color:#7a6796">{frontmatter.pubDate.toLocaleDateString("en", { dateStyle: "long" })}</p>
+<hr />
+<div class="blog-post-body">
 <slot />
+</div>
+<hr />
+<p style="color:#7a6796; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em;">by: {frontmatter.author}</p>
+
+<div class="tags" >
+					<p style="display:inline; font-family:'OCR-B 10 Pitch BT'">Tagged:</p>
+					<div class="tags-list" style="display:inline">
+    				{frontmatter.tags.map((tag: string) => (
+      					<p class="tag"><a href={`/posts/tags/${tag}`}>{tag}</a></p>
+   					))}
+					</div>
+</div>
+<p style="color:#d6cedc; font-style: italic;">Image Credits: {frontmatter.coverCredits}</p>
 </div>
 </div>
 </div>

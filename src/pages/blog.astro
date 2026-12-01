@@ -31,7 +31,7 @@ const renderedPosts = await Promise.all(
 					<p style="display:inline; font-family:'OCR-B 10 Pitch BT'">Tagged:</p>
 					<div class="tags-list" style="display:inline">
     				{post.data.tags.map((tag: string) => (
-      					<p class="tag"><a href={`/tags/${tag}`}>{tag}</a></p>
+      					<p class="tag"><a href={`/posts/tags/${tag}`}>{tag}</a></p>
    					))}
 					</div>
   				</div>
