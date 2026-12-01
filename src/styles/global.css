@@ -27,7 +27,7 @@ html {
 
 body {
   margin: 0;
-  line-height: 1.5;
+  
   font-size: 1em;
   opacity: 0;
   animation: fadeIn 2s forwards;
@@ -118,7 +118,7 @@ h4 span a{
 }
 
 .medium-gallery a {
-  color: black;
+  color: #545454;
   text-decoration: none;
 }
 
@@ -129,7 +129,29 @@ h4 span a{
 .medium-gallery:after {
   content:'';
   display: block;
-  border-top: 1px solid black;
+  border-top: 1px solid #d6cedc;
+  margin-top: 0.1em;
+  margin-bottom: 1.5em;
+}
+
+.sub-medium-gallery {
+  display: inline-block;
+  color: #7a6796;
+}
+
+.sub-medium-gallery a {
+  color: #8c8c8c;
+  text-decoration: none;
+}
+
+.sub-medium-gallery span{
+  color:#d780dd
+}
+
+.sub-medium-gallery:after {
+  content:'';
+  display: block;
+  border-top: 1px solid #d6cedc;
   margin-top: 0.1em;
   margin-bottom: 1.5em;
 }
@@ -154,7 +176,7 @@ h5 {
 @media (min-width: 636px) {
   h5 {
     font-size: 1.42rem;
-    margin-top:0.5rem;
+    line-height: 2rem;
   }
 }
 
@@ -168,10 +190,10 @@ p {
   font-family: 'Space Grotesk Variable', sans-serif;
   font-weight:300;
   font-style:normal;
-  font-size: 0.8em;
+  font-size: 0.85em;
   word-spacing: normal;
   text-align: justify ;
-  line-height: 1.75rem;
+  line-height: 1.8rem;
 }
 
 @media (min-width: 636px) {
@@ -241,6 +263,10 @@ hr {
   font-weight: normal;
   text-transform: uppercase;
   color: #000000;
+}
+
+.nav-links-mobile span {
+  color: #d52bd3;
 }
 
 .nav-links-mobile a:hover,
@@ -313,18 +339,13 @@ hr {
 .nav-meta-links-desktop a {
   display: inline-block;
   vertical-align: text-bottom;
-  margin:1.2rem;
-  padding: 0px;
+  padding-bottom: 1.2em;
   text-decoration: none;
   font-size: 1.15rem;
   font-weight: normal;
   text-transform: uppercase;
   color: #000000;
   background-color: none;
-}
-
-.nav-meta-links-desktop .mail-icon-container {
-  margin-bottom: 0.3rem;
 }
 
 .nav-meta-links-desktop a:hover,
@@ -443,7 +464,7 @@ hr {
   margin: auto;
   width: fit-content;
   border-radius: 19px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.09em;
 }
 
 .abutton a:link,
@@ -463,7 +484,10 @@ hr {
 @media screen and (max-width: 637px) {
   .abutton a {
     font-size: 0.7rem;
-    padding: 0.5rem 0.75rem;
+    padding: 0.5rem 0.8rem;
+    letter-spacing: 0.07em;
+    border-radius: 15px;
+    word-spacing: -0.15em;
   }
 }
 
@@ -471,7 +495,7 @@ hr {
 
 .content {
   margin: 0.75rem;
-
+  line-height: 1.5rem;
 }
 
 @media (min-width: 636px) {
@@ -568,8 +592,15 @@ hr {
 /* Markdown Portfolio Styling */
 
 .markdown-portfolio-container {
-  margin-top: 5%;
+  margin-top:-0.5em;
   text-align: center;
+}
+.markdown-portfolio-container img {
+  
+  max-width: 100%;
+  height:auto;
+  pointer-events: none;
+  
 }
 
 /* Blog Styling */
@@ -615,8 +646,10 @@ hr {
 
 .tag {
   font-family:'OCR-B 10 Pitch BT';
-  display: inline;
-  padding-left: 1em;
+  display: inline-block;
+  line-height: 0.8em;
+  margin-top: 0;
+  padding-right: 0.8em;
 }
 
 .tags p {

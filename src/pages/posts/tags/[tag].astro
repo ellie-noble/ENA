@@ -27,11 +27,13 @@ const { blog } = Astro.props;
   <div class="blog-container">
   <div class="content">
     <div class="blog-posts">
-  <p>Posts tagged with {tag}:</p>
+  <div class="row-text-center"><div class="medium-gallery"><h4>Posts tagged with <span>"{tag}"</span></h4></div></div>
   <ul>
     {blog.map((blog) => 
     <a href={`/posts/${blog.id}/`}><Image src={blog.data.cover} alt={blog.data.coverAlt} width="1260" /></a>
-    <BlogPost url={`/posts/${blog.id}/`} title={blog.data.title} pubDate={blog.data.pubDate} series={blog.data.series} />)}
+    <BlogPost url={`/posts/${blog.id}/`} title={blog.data.title} pubDate={blog.data.pubDate} series={blog.data.series} />
+    <p><em>{blog.data.description}</em></p>
+    )}
     
   </ul>
   </div>
