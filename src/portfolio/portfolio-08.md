@@ -1,6 +1,7 @@
 ---
 title: 'Velvet Box'
 pubDate: 2017-09-09
+createdDate: 'Summer 2022'
 description: 'The lengths we go to for desire, while avoiding the pain of human relations.'
 author: 'Ellie Noble'
 image:

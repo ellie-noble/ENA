@@ -1,6 +1,7 @@
 ---
 title: 'Self Portrait with Telephone'
 pubDate: 2018-09-01
+createdDate: 'Summer 2022'
 description: 'Inspired by the airbush art of Syd Brak'
 author: 'Ellie Noble'
 image:
@@ -14,4 +15,3 @@ coverAlt: "Girl with heart shaped sunglasses holds telephone"
 featured: '0'
 ---
 Just me and a phone
-

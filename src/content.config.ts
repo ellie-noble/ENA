@@ -10,6 +10,7 @@ const portfolio = defineCollection({
     schema: ({image}) => z.object({
       title: z.string(),
       pubDate: z.date(),
+      createdDate: z.string(),
       description: z.string(),
       author: z.string(),
       image: z.object({

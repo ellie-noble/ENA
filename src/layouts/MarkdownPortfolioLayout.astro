@@ -6,10 +6,27 @@ const { frontmatter } = Astro.props;
 
 ---
 <BaseLayout pageTitle={frontmatter.title}>
+  <div class="content">
 <div class="markdown-portfolio-container">
-
+  <div class="portfolio-main-image">
+{frontmatter.cover && (
+      <Image 
+        src={frontmatter.cover} 
+        alt={`Cover image for ${frontmatter.title}`} 
+        width={776}
+        height={970}
+        quality={100}
+      />
+    )}
+  </div>
+<div class="portfolio-written-content">
 <slot />
-
+<hr />
+<div class="portfolio-sign-off" style="text-align: right;">
+<p style="color:#7a6796; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em; text-align:right">Created: {frontmatter.createdDate}</p>
+<p style="color:#d6cedc; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em; text-align:right">Posted: {frontmatter.pubDate.toLocaleDateString("en", { dateStyle: "long" })}</p>
 </div>
-
+</div>
+</div>
+</div>
 </BaseLayout>

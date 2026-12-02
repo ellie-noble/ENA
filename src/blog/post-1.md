@@ -1,7 +1,7 @@
 ---
 title: 'Once Upon A Time.'
 pubDate: 2026-11-26
-description: 'Starting a story that is both personal + universal, this is the first post in a series looking at creation and the pursuit of self-identity through art.'
+description: 'Starting a story that is both personal + universal: The first post in a series looking at creation and the pursuit of self-identity through art.'
 author: 'Ellie Noble'
 series: 'The (Lost) Princess Diaries'
 cover: "./images/blog-img-princess-collage.jpg"

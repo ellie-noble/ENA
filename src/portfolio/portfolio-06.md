@@ -1,6 +1,7 @@
 ---
 title: 'Mechanical Bride'
 pubDate: 2024-03-21
+createdDate: 'Summer 2022'
 description: 'Test stop motion animation.'
 author: 'Ellie Noble'
 image:

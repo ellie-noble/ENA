@@ -99,8 +99,9 @@ h4 {
   text-transform: uppercase;
   font-weight: normal;
   font-size: 0.8em;
-  margin-top: 0.5em;
-  margin-bottom: 0.1em;
+  margin-top: 0.2em;
+  margin-bottom: 0.5em;
+  line-height: 0.8em;
   color: #7a6796;
 }
 
@@ -130,7 +131,7 @@ h4 span a{
   content:'';
   display: block;
   border-top: 1px solid #d6cedc;
-  margin-top: 0.1em;
+  margin-top: 0.5em;
   margin-bottom: 1.5em;
 }
 
@@ -152,30 +153,32 @@ h4 span a{
   content:'';
   display: block;
   border-top: 1px solid #d6cedc;
-  margin-top: 0.1em;
+  margin-top: 0.5em;
   margin-bottom: 1.5em;
 }
 
 @media (min-width: 636px) {
   h4 {
     font-size: 1rem;
+    
   }
 }
 
 h5 {
   font-family: 'Testgenue';
-  margin-top: 0.4rem;
+  margin-top: 0.2rem;
   font-size: 1rem;
   word-spacing: 0.2em;
   letter-spacing: 0em;
   font-weight: normal;
-  margin-block-end: 0;
+  margin-block-end: 0.5rem;
  
 }
 
 @media (min-width: 636px) {
   h5 {
     font-size: 1.42rem;
+    margin-top: 0.3rem;
     line-height: 2rem;
   }
 }
@@ -573,7 +576,7 @@ hr {
 
 .portfolio-cards .featured-folio-image { position: relative; cursor:pointer; }
 
-.portfolio-cards .featured-folio-image img { display: block; }
+
 
 .portfolio-cards .featured-folio-image .featured-heart {
   width:8%;
@@ -589,6 +592,7 @@ hr {
   }
 }
 
+
 /* Markdown Portfolio Styling */
 
 .markdown-portfolio-container {
@@ -601,6 +605,65 @@ hr {
   height:auto;
   pointer-events: none;
   
+}
+
+.portfolio-written-content h2 {
+  width:fit-content;
+  position:relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.portfolio-written-content h2:after {
+  content:'';
+  display: block;
+  width:100%;
+  height: 1px;
+  background: #d6cedc  ;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.portfolio-written-content h3 {
+  color: #7a6796;
+}
+
+.portfolio-written-content hr {
+  background-color:#d6cedc;
+ 
+}
+
+.portfolio-written-content h3:after {
+  content:'';
+  display: block;
+  border-top: 1px solid #d6cedc;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5em;
+}
+
+.portfolio-sign-off p {
+  line-height: 0.5em;
+}
+
+@media (min-width: 636px) {
+.portfolio-written-content {
+  margin: auto;
+  width: 56%;
+}
+}
+
+@media (min-width: 636px) {
+  .markdown-portfolio-container img {
+  margin: auto;
+  width: 56%;
+}
+}
+
+@media (max-width: 637px) {
+  .portfolio-written-content h3 {
+  font-size: 1rem;
+}
 }
 
 /* Blog Styling */

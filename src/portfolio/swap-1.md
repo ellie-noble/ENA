@@ -1,6 +1,7 @@
 ---
 title: 'Soft Ties'
 pubDate: 2011-09-01
+createdDate: 'Summer 2022'
 description: 'Photoart tryptich. Playing with ones constraints.'
 author: 'Ellie Noble'
 image:

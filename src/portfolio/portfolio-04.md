@@ -1,6 +1,7 @@
 ---
 title: 'Feminine Studies'
 pubDate: 2019-09-01
+createdDate: 'Summer 2022'
 description: 'An image of a desk'
 author: 'Ellie Noble'
 image:
