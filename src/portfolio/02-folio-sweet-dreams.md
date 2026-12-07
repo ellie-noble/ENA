@@ -19,7 +19,7 @@ featured: '0'
 
 Having admired the work of charachter designers and [BJD](https://en.wikipedia.org/wiki/Ball-jointed_doll) makers for the previous 2 decades, and drawing on my own stylised photography and fashion illustrations, I aimed to create a doll that expressed this aesthetic sensibility. A design which could function as a physical avatar in my imagemaking, while conjuring the magic of materialised imagination so unique to toys.
 
-After some early experimentation with sculpting human (or humanesque) features, I realised that this was really a lot more challenging than I had anticipated! Keen to improve, I moved away from the strict 'doll' brief and instead imagined how the skull of one of my idealised charachters might look? I then played with various ideas for charachterful animals based on 2D sketches, all the while trying to envision these objects/creatures/toys as part of a greater aesthetic world or environment.
+After some early experimentation with sculpting human (or humanesque) features, I realised that this was really a lot more challenging than I had anticipated! Keen to improve, I moved away from the strict 'doll' brief and instead imagined how the skull of one of my idealised characters might look? I then played with various ideas for expressive animals based on 2D sketches, all the while trying to envision these objects/creatures/toys as part of a greater aesthetic world or environment.
 
 ![Hand holding bright pink shiny doll-like skull](./images/folio-sweet-dreams-03.jpg)
 *Magenta resin 'Princess Skull' by Ellie Noble / Digital Wonderland*
@@ -44,8 +44,8 @@ Looking back on this project from the distance of 4.5 years, I realise that the 
 
 ---
 
-There is something at the core of the human maker; something impelled to manifest the products of their *own specific mind* that must remain strong: Despite being afloat in a vast ocean of meaningless imagery; fully aware that any mainstream success means being plagerised and regurgitated by Temu sweatshops.
+There is something at the core of the human maker; something impelled to manifest the products of their *own specific mind* that needs to remain strong: Despite being afloat in a vast ocean of meaningless imagery; fully aware that any mainstream success means being plagerised and regurgitated by Temu sweatshops.
 
 The project mirrored back to me some greater life situations and ongoing patterns of behavior. It demanded me to take a look at the value that I place upon my efforts and reconsider some of my economic beliefs regarding validation.
 
-All in all, my brief foray into toymaking was something that I have [long obsessed about](www.thedoll.com), and to which I hope to return one day (soon 🤞). In attempting to get to grips with a brand new medium, I found myself developing a far greater appreciation for the creative process as a whole...and of all the casualties, frustrations, questions and failures that come along with it!  
+All in all, my brief foray into toymaking was something that I have [long obsessed about](www.thedoll.com), and to which I hope to return one day (soon 🤞). In attempting to get to grips with a brand new medium, I found myself developing a far greater appreciation for the creative process as a whole...and of all the casualties, frustrations, questions and failures that come along with it.  

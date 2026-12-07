@@ -13,10 +13,10 @@ const portfolio = defineCollection({
       createdDate: z.string(),
       description: z.string(),
       author: z.string(),
-      image: z.object({
+      video: z.object({
         url: z.string(),
         alt: z.string()
-      }),
+      }).optional(),
       cover: image(),
       coverAlt: z.string(),
       medium: z.string(),

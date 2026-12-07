@@ -34,7 +34,7 @@ const { frontmatter } = Astro.props;
             <h4 style='margin-top: 0.9rem;'><a href='/work' style='color:#8c8c8c; text-decoration: none;'>work</a><a href={`/medium/${frontmatter.medium}`} style="color:#d780dd; text-decoration: none;">/{frontmatter.medium}</a><a href={`/submedium/${frontmatter.submedium}`} style='colour:#d52bd3;text-decoration: none;'>/{frontmatter.submedium}</a></h4>
           </div>
           <div class="right-sign-off-column" style="text-align: right;">
-            <p style="color:#7a6796; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em; text-align:right; line-height: 0.8rem;">Project Date: {frontmatter.createdDate}</p>
+            <p style="color:#7a6796; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em; text-align:right; ">Project Date: {frontmatter.createdDate}</p>
             <p style="color:#d52bd3; font-family:'OCR-B 10 Pitch BT';letter-spacing: -0.05em; text-align:right">Posted: {frontmatter.pubDate.toLocaleDateString("en", { dateStyle: "short" })}</p>
           </div>
         </div>

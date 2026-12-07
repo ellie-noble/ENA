@@ -1,5 +1,5 @@
 ---
-title: 'Sweet Dreams'
+title: 'Swappy Swap'
 pubDate: 2026-12-12
 createdDate: 'Summer 2022'
 description: '3d Printed art toys'
