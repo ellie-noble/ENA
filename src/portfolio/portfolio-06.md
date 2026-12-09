@@ -12,6 +12,7 @@ coverAlt: "Robot doll BxW"
 video:
     url: "/videos/portfolio-mechanical-bride.mp4"
     alt: 'Robot doll in veil with bouquet of flowers'
+videoPoster: "/videos/portfolio-mechanical-bride-poster.jpg"
 featured: '2'
 ---
 A 3d printed doll charachter reflects on the fleeting nature of feminine allure.

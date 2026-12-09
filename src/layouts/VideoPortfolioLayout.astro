@@ -9,7 +9,7 @@ const { frontmatter } = Astro.props;
   <div class="content">
     <div class="markdown-portfolio-container">
       <div class="portfolio-main-image">
-      <video id='video' src= {frontmatter.video.url} width="776" controls></video>
+      <video id='video' src= {frontmatter.video.url} width="776" controls poster={frontmatter.videoPoster}></video>
     </div>
       <div class="portfolio-titles">
         <h5 style="font-size:2em; margin-top:1.8em; margin-bottom:1.8em;">"{frontmatter.title}"</h5>
@@ -26,12 +26,13 @@ const { frontmatter } = Astro.props;
             <h4 style='margin-top: 0.6rem;'><a href='/work' style='color:#8c8c8c; text-decoration: none;'>work</a><a href={`/medium/${frontmatter.medium}`} style="color:#d780dd; text-decoration: none;">/{frontmatter.medium}</a><a href={`/submedium/${frontmatter.submedium}`} style='colour:#d52bd3;text-decoration: none;'>/{frontmatter.submedium}</a></h4>
           </div>
           <div class="right-sign-off-column" style="text-align: right;">
-            <p style="color:#7a6796;">Project Date: {frontmatter.createdDate}</p>
-            <p style="color:#d52bd3;">Posted: {frontmatter.pubDate.toLocaleDateString("en", { year:"numeric", month:"long" })}</p>
+            <p style="color:#545454;">Project Date: {frontmatter.createdDate}</p>
+            <p style="color:#8c8c8c;">Posted: {frontmatter.pubDate.toLocaleDateString("en", { year:"numeric", month:"long" })}</p>
           </div>
         </div>
       </div>
     </div>
-  <br />
+ <br />
 </div>
+
 </BaseLayout>

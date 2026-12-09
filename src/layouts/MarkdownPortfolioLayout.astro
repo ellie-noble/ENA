@@ -34,12 +34,12 @@ const { frontmatter } = Astro.props;
             <h4 style='margin-top: 0.6rem;'><a href='/work' style='color:#8c8c8c; text-decoration: none;'>work</a><a href={`/medium/${frontmatter.medium}`} style="color:#d780dd; text-decoration: none;">/{frontmatter.medium}</a><a href={`/submedium/${frontmatter.submedium}`} style='colour:#d52bd3;text-decoration: none;'>/{frontmatter.submedium}</a></h4>
           </div>
           <div class="right-sign-off-column" style="text-align: right;">
-            <p style="color:#7a6796;">Project Date: {frontmatter.createdDate}</p>
-            <p style="color:#d52bd3;">Posted: {frontmatter.pubDate.toLocaleDateString("en", { year:"numeric", month:"long" })}</p>
+            <p style="color:#545454;">Project Date: {frontmatter.createdDate}</p>
+            <p style="color:#8c8c8c;">Posted: {frontmatter.pubDate.toLocaleDateString("en", { year:"numeric", month:"long" })}</p>
           </div>
         </div>
       </div>
     </div>
-  <br />
+    <br />
 </div>
 </BaseLayout>

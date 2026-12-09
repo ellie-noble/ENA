@@ -48,7 +48,6 @@ body {
 
 @media (min-width: 636px) {
   .body-wrapper {
-    width: 100%;
     max-width: 138ch;
     padding: 1em;
     font-size: 1em;
@@ -640,11 +639,11 @@ hr {
 
 
 .right-sign-off-column p {
-  line-height: 0rem;
+  line-height: 0.2rem;
   font-family:'OCR-B 10 Pitch BT';
   letter-spacing: -0.07em;
   text-align:right;
-  margin-top: 0.9rem;
+  margin-top: 0.8rem;
   font-size: 0.8rem;
 }
 

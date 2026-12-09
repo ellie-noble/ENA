@@ -17,6 +17,7 @@ const portfolio = defineCollection({
         url: z.string(),
         alt: z.string()
       }).optional(),
+      videoPoster: z.string().optional(),      
       cover: image(),
       coverAlt: z.string(),
       medium: z.string(),

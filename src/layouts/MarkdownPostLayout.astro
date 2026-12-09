@@ -20,8 +20,8 @@ const { frontmatter } = Astro.props;
     )}
 <h1 style="margin-top: 0.7em; margin-bottom: 0.7em">{frontmatter.title}</h1>
 <hr />
-<h5 style="text-transform: uppercase; color:#d52bd3; margin-top:0.8rem; margin-bottom: 0.1;">{frontmatter.series}</h5>
-<p class="post-date" style="margin-block-start: 0; margin-block-end: 0.7em; color:#7a6796; line-height: 1rem;">{frontmatter.pubDate.toLocaleDateString("en", { dateStyle: "long" })}</p>
+<h5 style="text-transform: uppercase; color:#d52bd3; margin-top:0.8rem;">{frontmatter.series}</h5>
+<p class="post-date" style="font-size:0.9rem; letter-spacing: -0.04rem; margin-block-start: 0; margin-block-end: 1.3rem; color:#7a6796; line-height: 0.5rem;">{frontmatter.pubDate.toLocaleDateString("en", { dateStyle: "long" })}</p>
 <hr />
 <div class="blog-post-body">
 <slot />
