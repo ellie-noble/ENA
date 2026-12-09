@@ -10,7 +10,7 @@ submedium: 'animation'
 cover: "./images/card-img-mechanical-bride.jpg"
 coverAlt: "Robot doll BxW"
 video:
-    url: "https://files.catbox.moe/ghr6po.mp4"
+    url: "/videos/portfolio-mechanical-bride.mp4"
     alt: 'Robot doll in veil with bouquet of flowers'
 featured: '2'
 ---

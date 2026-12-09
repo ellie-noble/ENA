@@ -282,7 +282,7 @@ hr {
 
 .nav-links-mobile a:hover,
 .nav-links-mobile a:focus {
-  color: #d52bd3;
+  color:#4900a8;
   text-decoration: none;
 }
 
@@ -606,10 +606,16 @@ hr {
   text-align: center;
 }
 .markdown-portfolio-container img {
-  
   max-width: 100%;
   height:auto;
   pointer-events: none;
+  margin-top: 1.5em;
+  margin-bottom: -0.25em;
+}
+
+.markdown-portfolio-container video {
+  max-width: 100%;
+  height:auto;
   margin-top: 1.5em;
   margin-bottom: -0.25em;
 }
@@ -629,19 +635,24 @@ hr {
 
 .portfolio-sign-off {
   display: grid;
-  grid-template-columns: 2fr 3fr;
+  grid-template-columns: 4fr 5fr;
   }
 
-.portfolio-sign-off p {
-  font-size: 0.8em;
-  line-height: 0.2em;
-  padding-top: 0.3em;
+
+.right-sign-off-column p {
+  line-height: 0rem;
+  font-family:'OCR-B 10 Pitch BT';
+  letter-spacing: -0.07em;
+  text-align:right;
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
 }
 
 @media (min-width: 636px) {
-  .portfolio-sign-off p {
-    font-size: 1em;
-    padding-top: 0.2em;
+  .right-sign-off-column p {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    letter-spacing: -0.04rem;
   }
 }
 
