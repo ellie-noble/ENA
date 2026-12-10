@@ -1,0 +1,21 @@
+---
+---
+<div class="row-text-center">
+    <form
+    name="subscribers"
+    method="POST"
+    data-netlify="true"
+    netlify-honeypot="bot-field"
+    action="/thank-you"
+>
+    <input type="hidden" name="form-name" value="subscribers" />
+
+    <p class="hidden" style="display: none;">
+        <label>Don't fill this out: <input name="bot-field" /></label>
+    </p>
+
+    <label for="email">Subscribe to the newsletter: </label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+    <button type="submit" >Subscribe</button>
+</form>
+</div>
