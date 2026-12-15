@@ -3,17 +3,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Splash from '../components/Splash.astro';
 import FeaturedPortfolioModule from '../components/FeaturedPortfolioModule.astro';
 import About from '../components/About.astro';
-import SubscribeForm from '../components/SubscribeForm.astro'
+import InTouch from '../components/InTouch.astro';
 
 const pageTitle = "Home";
 ---
 <BaseLayout pageTitle={pageTitle} >
 	<Splash />
-	<br />
 	<FeaturedPortfolioModule />
-	<br />
 	<About />
-	<br />
-	<SubscribeForm />
-	<br />
+	<InTouch />
 </BaseLayout>

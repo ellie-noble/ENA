@@ -1,0 +1,24 @@
+---
+import SubscribeForm from './SubscribeForm.astro';
+import { Image } from 'astro:assets';
+import feminineStudies from '../assets/feminine-studies-1260-945.jpg';
+import feminineSquare from '../assets/test-square-feminine-studies.jpg';
+
+---
+<div class="content">
+    <div class="subscribe-container">
+        <div class="subscribe-content">
+            <Image class="subscribe-desktop-img" src= {feminineStudies} alt="Desktop with open notebook and kitch ornaments" style="display:none"/>
+            <Image class="subscribe-mobile-img" src= {feminineSquare} alt="Desktop with open notebook and kitch ornaments" width='809px' height='809px' />
+                
+                <h3 id="subscribe-heading">Desktop Dispatches?</h3>
+            <p>For occasional updates <br />and full archive access,</p>
+            <SubscribeForm />
+            <p style="margin-top:1.5rem; color:#d6cedc; font-size:0.85rem">
+                (I promise not to spam you <br />- unsubscribe anytime!)
+        
+            </p>
+        
+    </div>
+</div>
+</div>
