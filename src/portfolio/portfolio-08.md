@@ -7,6 +7,7 @@ author: 'Ellie Noble'
 image:
     url: 'https://files.catbox.moe/29lmfu.jpg'
     alt: 'Girl at window with mysterious metal case'
+embed: '/doll-text-test.pdf'
 tags: ["erotic", "storytelling"]
 medium: 'narrative'
 submedium: 'short'

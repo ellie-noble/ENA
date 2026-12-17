@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const pdfUrl = "/doll-text-test.pdf";
+---
+
+<BaseLayout pageTitle='Test PDF'>
+    <p>Heelo</p>
+    <section class="pdf-viewer">
+        <p>
+            <a href={pdfUrl} target="_blank" rel="noopener noreferrer">
+                 Open or download the PDF
+            </a>
+        </p>
+    <div class="row-text-center">    
+    <iframe
+        src={pdfUrl}
+        title="Embedded PDF document"
+        width="56%"
+        height="700"
+        style="border: 0; "
+    ></iframe>
+    </div>
+</section>
+</BaseLayout>

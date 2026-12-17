@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import MarkdownPortfolioLayout from '../../layouts/MarkdownPortfolioLayout.astro';
 import VideoPortfolioLayout from '../../layouts/VideoPortfolioLayout.astro';
+import EmbedPortfolioLayout from '../../layouts/EmbedPortfolioLayout.astro';
 
 export async function getStaticPaths() {
   const portfolio = await getCollection('portfolio');
@@ -16,6 +17,7 @@ const { Content } = await render(portfolio);
 const { submedium } = Astro.params;
 
 const isAnimation = portfolio.data.submedium === 'animation';
+const isShortFiction = portfolio.data.submedium === 'short';
 
 ---
 
@@ -23,7 +25,12 @@ const isAnimation = portfolio.data.submedium === 'animation';
   <VideoPortfolioLayout frontmatter={portfolio.data}>
     <Content />
   </VideoPortfolioLayout>   
-) : (
+  ) :
+isShortFiction ? (
+  <EmbedPortfolioLayout frontmatter={portfolio.data}>
+    <Content />
+  </EmbedPortfolioLayout>
+):(
   <MarkdownPortfolioLayout frontmatter={portfolio.data}>
     <Content />
   </MarkdownPortfolioLayout>

@@ -46,7 +46,7 @@ body {
     min-height: 100vh;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .body-wrapper {
     max-width: 138ch;
     padding: 1em;
@@ -71,7 +71,7 @@ h1 a {
   text-decoration: none;
 }
 
-@media screen and (max-width: 637px) {
+@media screen and (max-width: 639px) {
   h1 {
     font-size: 2rem;}
   }
@@ -172,7 +172,7 @@ h4 span a{
   margin-bottom: 1.5em;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   h4 {
     font-size: 1rem;
     
@@ -190,7 +190,7 @@ h5 {
  
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   h5 {
     font-size: 1.42rem;
     margin-top: 0.3rem;
@@ -214,7 +214,7 @@ p {
   line-height: 1.8rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   p {
     font-size:0.95em;
   }
@@ -328,14 +328,14 @@ hr {
 
 }
 
-@media screen and (max-width: 637px) {
+@media screen and (max-width: 639px) {
   .header-container-desktop {
     display: none;}
   }
 
 /* desktop nav styles */ 
 
-@media screen and (min-width: 636px) {
+@media screen and (min-width: 640px) {
   .header-container-desktop {
     display: flex;
     flex-direction: row;
@@ -437,7 +437,7 @@ hr {
     height: auto;
 }
 
-@media screen and (max-width: 637px) {
+@media screen and (max-width: 639px) {
 .splash-container {
     display: flex;
     flex-direction: column; /* Stack image and text vertically */
@@ -460,7 +460,7 @@ hr {
 
 
 
-@media screen and (min-width: 636px) {
+@media screen and (min-width: 640px) {
 .text-overlay {
   max-width: 45rem;
   text-align: center;
@@ -478,10 +478,41 @@ hr {
   text-transform: uppercase;
 }
 
-@media screen and (min-width: 636px) {
+@media screen and (min-width: 640px) {
+.text-overlay h2 {
+  font-size: 2.5em;
+  line-height: 1em;
+}
+}
+
+@media screen and (min-width: 768px) {
+.text-overlay h2 {
+  font-size: 3em;
+  line-height: 1em;
+  margin-bottom:0.75em;
+}
+}
+
+@media screen and (min-width: 992px) {
 .text-overlay h2 {
   font-size: 3.5em;
   line-height: 1.25em;
+  margin-bottom: 2rem;
+}
+
+.text-overlay {
+  margin-bottom: 2em;
+}
+}
+
+@media screen and (min-width: 1200px) {
+.text-overlay h2 {
+  margin-bottom: 0.75em;
+  line-height: 1.25em;
+}
+
+.text-overlay {
+  margin-bottom: 1.5em;
 }
 }
 
@@ -510,7 +541,7 @@ hr {
   text-decoration: none;
 }
 
-@media screen and (max-width: 637px) {
+@media screen and (max-width: 639px) {
   .abutton a {
     font-size: 0.7rem;
     padding: 0.5rem 0.8rem;
@@ -551,7 +582,7 @@ input[type="email"] {
   font-style: bold;
 }
 
-@media screen and (min-width: 636px) {
+@media screen and (min-width: 640px) {
   button[type="submit"] {
     margin-top:0rem;
   }
@@ -566,7 +597,7 @@ input[type="email"] {
   line-height: 1.5rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
 .content {
   margin-right: 0rem;
   margin-left: 0rem;
@@ -588,7 +619,7 @@ input[type="email"] {
   margin-bottom:20%;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .about-container .about-content {
   width: 56%;
   margin-top: 10%;
@@ -603,7 +634,11 @@ input[type="email"] {
 /* Card Module Styling */
 
 #portfolio {
-  margin-bottom: 3rem;
+  margin-bottom: 5rem;
+}
+
+#featured-portfolio {
+  margin-bottom: 2em;
 }
 
 .portfolio-cards {
@@ -615,7 +650,7 @@ input[type="email"] {
   list-style:none;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .portfolio-cards {
     gap: 3%;
     grid-template-columns: repeat(3, 1fr);
@@ -632,7 +667,7 @@ input[type="email"] {
   text-decoration: none;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
 .featured-mobile-only li {
   display:none;
 }
@@ -647,7 +682,7 @@ input[type="email"] {
   top:2%;
   right:2.5%; }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .portfolio-cards .featured-folio-image .featured-heart {
     width: 6%;
     height: auto;
@@ -704,7 +739,7 @@ input[type="email"] {
   font-size: 0.8rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .right-sign-off-column p {
     font-size: 0.9rem;
     margin-top: 1rem;
@@ -712,7 +747,7 @@ input[type="email"] {
   }
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
 .portfolio-written-content-container {
   margin: auto;
   width: 56%;
@@ -727,7 +762,7 @@ input[type="email"] {
   background-color:#ffffff
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .portfolio-main-image {
   display: block;
   width: 56%;
@@ -735,7 +770,7 @@ input[type="email"] {
 }
 }
 
-@media (max-width: 637px) {
+@media (max-width: 639px) {
   .portfolio-written-content-container h3 {
   font-size: 1rem;
 }
@@ -744,7 +779,7 @@ input[type="email"] {
 /* Blog Styling */
 
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .blog-container .blog-posts {
   margin: auto;
   width: 56%;
@@ -814,7 +849,7 @@ input[type="email"] {
   margin-top: 1rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .subscribe-container .subscribe-content {
   margin: auto;
   width: 56%;
@@ -832,7 +867,7 @@ input[type="email"] {
   margin-bottom:2em;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .subscribe-container .subscribe-content img {
     margin-top: 4rem;
     
@@ -862,7 +897,7 @@ input[type="email"] {
   margin-bottom: 0;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .subscribe-container .subscribe-content p br {
     display: none;
   }
@@ -877,7 +912,7 @@ input[type="email"] {
   padding-bottom: 1rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   .footer {
     margin-top:4rem;
     padding-bottom: 3rem;
@@ -890,7 +925,7 @@ input[type="email"] {
   padding-top:1rem;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   #footer-container {
     max-width: 138ch;
     margin: auto;
@@ -908,7 +943,7 @@ input[type="email"] {
   color: #d6cedc;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   #footer-right-column p{
     text-align: right;
     padding-right: 0.75rem;
@@ -924,14 +959,14 @@ input[type="email"] {
   
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   #footer-left-column {
   display: grid;
   grid-template-columns: 1fr 1fr;
 }
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
 #footer-container ul {
   margin-top: 1.38rem; 
 }  
@@ -963,7 +998,7 @@ input[type="email"] {
   
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   #footer-right-column {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -974,7 +1009,7 @@ input[type="email"] {
   display:inline;
 }
 
-@media (min-width: 636px) {
+@media (min-width: 640px) {
   #footer-right-column ul{
     display: grid;
   } 
